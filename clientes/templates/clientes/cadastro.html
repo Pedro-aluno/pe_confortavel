@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Cadastro de Cliente
+{% endblock %}
+
+{% block titulo_pagina %}
+Cadastro de Cliente
+{% endblock %}
+
+{% block corpo %}
+
+<form method="POST" id="idFrmCliente">
+
+    {% csrf_token %}
+
+    <div class="mb-3">
+        <label>CPF</label>
+        <input type="text"
+               class="form-control"
+               id="idTxtCpf"
+               name="cpf"
+               required>
+    </div>
+
+    <div class="mb-3">
+        <label>Nome</label>
+        <input type="text"
+               class="form-control"
+               id="idTxtNome"
+               name="nome"
+               required>
+    </div>
+
+    <div class="mb-3">
+        <label>Endereço</label>
+        <input type="text"
+               class="form-control"
+               id="idTxtEndereco"
+               name="endereco">
+    </div>
+
+    <div class="mb-3">
+        <label>Telefone</label>
+        <input type="text"
+               class="form-control"
+               id="idTxtTelefone"
+               name="telefone">
+    </div>
+
+    <button
+        type="submit"
+        class="btn btn-success"
+        id="idBtnSalvar">
+
+        Salvar
+
+    </button>
+
+</form>
+
+{% endblock %}

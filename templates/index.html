@@ -1,0 +1,67 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Página Inicial
+{% endblock %}
+
+{% block titulo_pagina %}
+Sistema Pé Confortável
+{% endblock %}
+
+{% block corpo %}
+
+<div class="row">
+
+    <div class="col-md-6 mb-3">
+
+        <div class="card shadow h-100">
+
+            <div class="card-body text-center">
+
+                <h3>👤 Clientes</h3>
+
+                <p>
+                    Cadastro e consulta de clientes.
+                </p>
+
+                <a href="/clientes/cadastro/"
+                   class="btn btn-primary">
+
+                    Acessar
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-6 mb-3">
+
+        <div class="card shadow h-100">
+
+            <div class="card-body text-center">
+
+                <h3>🏭 Fabricantes</h3>
+
+                <p>
+                    Cadastro e consulta de fabricantes.
+                </p>
+
+                <a href="/fabricantes/cadastro/"
+                   class="btn btn-success">
+
+                    Acessar
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

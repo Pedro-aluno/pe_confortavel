@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Lista de Clientes
+{% endblock %}
+
+{% block titulo_pagina %}
+Lista de Clientes
+{% endblock %}
+
+{% block corpo %}
+
+<table class="table table-striped table-hover table-bordered">
+
+    <thead>
+        <tr>
+            <th>CPF</th>
+            <th>Nome</th>
+            <th>Telefone</th>
+            <th>Email</th>
+        </tr>
+    </thead>
+
+    <tbody>
+
+        {% for cliente in clientes %}
+
+        <tr>
+            <td>{{ cliente.cpf }}</td>
+            <td>{{ cliente.nome }}</td>
+            <td>{{ cliente.telefone }}</td>
+            <td>{{ cliente.email }}</td>
+        </tr>
+
+        {% endfor %}
+
+    </tbody>
+
+</table>
+
+{% endblock %}
