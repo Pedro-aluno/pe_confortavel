@@ -15,20 +15,21 @@ Cadastro de Cliente
     {% csrf_token %}
 
     <div class="mb-3">
-        <label>CPF</label>
-        <input type="text"
-               class="form-control"
-               id="idTxtCpf"
-               name="cpf"
-               required>
-    </div>
-
-    <div class="mb-3">
         <label>Nome</label>
         <input type="text"
                class="form-control"
                id="idTxtNome"
                name="nome"
+               required>
+    </div>
+
+    <div class="mb-3">
+        <label>CPF</label>
+        <input type="text"
+               class="form-control"
+               id="idTxtCpf"
+               name="cpf"
+               maxlength="11"
                required>
     </div>
 
@@ -45,7 +46,55 @@ Cadastro de Cliente
         <input type="text"
                class="form-control"
                id="idTxtTelefone"
+               maxlength="9"
                name="telefone">
+    </div>
+
+    <div class="mb-3">
+    <label>UF</label>
+    <input type="text"
+           class="form-control"
+           name="uf"
+           maxlength="2"
+           required>
+    </div>
+
+    <div class="mb-3">
+    <label>Cidade</label>
+    <input type="text"
+           class="form-control"
+           name="cidade">
+    </div>
+
+    <div class="mb-3">
+    <label>Gênero</label>
+    <select class="form-select" name="genero" required>
+        <option value="">Selecione</option>
+        <option value="M">Masculino</option>
+        <option value="F">Feminino</option>
+        <option value="O">Outro</option>
+    </select>
+    </div>
+
+    <div class="mb-3">
+    <label>Contato</label>
+    <input type="text"
+           class="form-control"
+           name="contato">
+    </div>
+
+    <div class="mb-3">
+    <label>Email</label>
+    <input type="email"
+           class="form-control"
+           name="email">
+    </div>
+
+    <div class="mb-3">
+    <label>Senha</label>
+    <input type="password"
+           class="form-control"
+           name="senha">
     </div>
 
     <button

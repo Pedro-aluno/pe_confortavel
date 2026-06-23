@@ -20,7 +20,7 @@ class Cliente(models.Model):
     )
     
     telefone = models.CharField(
-        max_length=11,
+        max_length=9,
         help_text='Telefone do cliente'
     )
     

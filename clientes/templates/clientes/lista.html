@@ -14,10 +14,12 @@ Lista de Clientes
 
     <thead>
         <tr>
-            <th>CPF</th>
             <th>Nome</th>
+            <th>CPF</th>
             <th>Telefone</th>
             <th>Email</th>
+            <th>UF</th>
+            <th>Cidade</th>
         </tr>
     </thead>
 
@@ -26,10 +28,12 @@ Lista de Clientes
         {% for cliente in clientes %}
 
         <tr>
-            <td>{{ cliente.cpf }}</td>
             <td>{{ cliente.nome }}</td>
+            <td>{{ cliente.cpf }}</td>
             <td>{{ cliente.telefone }}</td>
             <td>{{ cliente.email }}</td>
+            <td>{{ cliente.uf }}</td>
+            <td>{{ cliente.cidade }}</td>
         </tr>
 
         {% endfor %}
