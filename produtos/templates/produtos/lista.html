@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Lista Produtos
+{% endblock %}
+
+{% block titulo_pagina %}
+Lista de Produtos
+{% endblock %}
+
+{% block corpo %}
+
+<table
+    class="table table-striped table-hover table-bordered">
+
+    <thead>
+
+        <tr>
+
+            <th>ID</th>
+            <th>Nome</th>
+            <th>Compra</th>
+            <th>Venda</th>
+            <th>Cor</th>
+            <th>Fabricante</th>
+
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+        {% for produto in produtos %}
+
+        <tr>
+
+            <td>{{ produto.id }}</td>
+
+            <td>{{ produto.nome }}</td>
+
+            <td>R$ {{ produto.preco_compra }}</td>
+
+            <td>R$ {{ produto.preco_venda }}</td>
+
+            <td>{{ produto.cor }}</td>
+
+            <td>{{ produto.fabricante.nome }}</td>
+
+        </tr>
+
+        {% endfor %}
+
+    </tbody>
+
+</table>
+
+{% endblock %}
