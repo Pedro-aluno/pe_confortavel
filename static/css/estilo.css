@@ -1,0 +1,159 @@
+body{
+    background:#eef2f7;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.container{
+    margin-top:35px;
+}
+
+.navbar{
+    background:#1e3a5f;
+    padding:15px 0;
+}
+
+.navbar-brand{
+    font-size:1.6rem;
+    font-weight:bold;
+}
+
+.nav-link{
+
+    color:white !important;
+
+    margin-left:15px;
+
+    border-radius:8px;
+
+    transition:.3s;
+
+}
+
+.nav-link:hover{
+
+    background:#2b4b74;
+
+    color:#ffc107 !important;
+
+}
+
+h1{
+
+    color:#1e3a5f;
+
+    font-weight:700;
+
+    margin-bottom:30px;
+
+}
+
+
+form{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.form-control,
+.form-select{
+
+    border-radius:10px;
+
+    border:1px solid #ced4da;
+
+    padding:10px;
+
+}
+
+.form-control:focus,
+.form-select:focus{
+
+    border-color:#0d6efd;
+
+    box-shadow:0 0 10px rgba(13,110,253,.25);
+
+}
+
+
+label{
+
+    font-weight:600;
+
+    margin-bottom:5px;
+
+}
+
+
+.btn{
+
+    border-radius:10px;
+
+    font-weight:bold;
+
+    padding:10px 25px;
+
+    transition:.3s;
+
+}
+
+.btn-success{
+
+    background:#198754;
+
+    border:none;
+
+}
+
+.table{
+
+    background:white;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+}
+
+.table thead{
+
+    background:#1e3a5f;
+
+    color:white;
+
+}
+
+.table tbody tr{
+
+    transition:.2s;
+
+}
+
+.table tbody tr:hover{
+    background:#edf4ff;
+}
+
+
+img{
+
+    border-radius:10px;
+
+}
+
+.card{
+
+    border:none;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+

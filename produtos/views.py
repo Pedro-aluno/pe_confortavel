@@ -10,7 +10,7 @@ def cadastro_produto(request):
     if request.method == 'POST':
 
         fabricante = Fabricante.objects.get(
-            id=request.POST.get('fabricante')
+            codigo=request.POST.get('fabricante')
         )
 
         Produto.objects.create(

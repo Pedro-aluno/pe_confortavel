@@ -48,13 +48,6 @@ Cadastro de Produto
     </div>
 
     <div class="mb-3">
-        <label>Imagem</label>
-        <input type="text"
-               class="form-control"
-               name="imagem">
-    </div>
-
-    <div class="mb-3">
         <label>Fabricante</label>
 
         <select
@@ -63,7 +56,7 @@ Cadastro de Produto
 
             {% for fabricante in fabricantes %}
 
-                <option value="{{ fabricante.id }}">
+                <option value="{{ fabricante.codigo }}">
                     {{ fabricante.nome }}
                 </option>
 
