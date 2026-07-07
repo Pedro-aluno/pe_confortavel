@@ -34,7 +34,29 @@ Lista de Clientes
             <td>{{ cliente.email }}</td>
             <td>{{ cliente.uf }}</td>
             <td>{{ cliente.cidade }}</td>
+
+            <td>
+
+                <a href="/clientes/editar/{{ cliente.cpf }}/"
+                class="btn btn-warning btn-sm">
+
+                ✏️ Editar
+
+                </a>
+
+                <a href="/clientes/excluir/{{ cliente.cpf }}/"
+                class="btn btn-danger btn-sm">
+
+                🗑️ Excluir
+
+            </a>
+
+        </td>
+
+</tr>
+
         </tr>
+        
 
         {% endfor %}
 

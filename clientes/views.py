@@ -1,5 +1,6 @@
 from django.shortcuts import render
 from clientes.models import Cliente
+from django.shortcuts import redirect
 # Create your views here.
 
 def cadastrar_cliente(request):
@@ -33,3 +34,35 @@ def listar_clientes(request):
         'clientes/lista.html',
         {'clientes': clientes}
     )
+    
+def excluir_cliente(request, cpf):
+
+    cliente = Cliente.objects.get(cpf=cpf)
+    cliente.delete()
+
+    return redirect('lista_clientes')
+
+def editar_cliente(request, cpf):
+
+    cliente = Cliente.objects.get(cpf=cpf)
+
+    if request.method == 'POST':
+
+        cliente.nome = request.POST.get('nome')
+        cliente.telefone = request.POST.get('telefone')
+        cliente.endereco = request.POST.get('endereco')
+        cliente.cidade = request.POST.get('cidade')
+        cliente.uf = request.POST.get('uf')
+        cliente.genero = request.POST.get('genero')
+        cliente.contato = request.POST.get('contato')
+        cliente.email = request.POST.get('email')
+
+        cliente.save()
+
+        return redirect('lista_clientes')
+
+    return render(
+        request,
+        'clientes/editar.html',
+        {'cliente': cliente}
+    )  
