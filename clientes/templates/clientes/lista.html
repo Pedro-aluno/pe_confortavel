@@ -20,6 +20,7 @@ Lista de Clientes
             <th>Email</th>
             <th>UF</th>
             <th>Cidade</th>
+            <th>Ações</th>
         </tr>
     </thead>
 
@@ -35,25 +36,22 @@ Lista de Clientes
             <td>{{ cliente.uf }}</td>
             <td>{{ cliente.cidade }}</td>
 
-            <td>
+            <td class="text-center">
 
-                <a href="/clientes/editar/{{ cliente.cpf }}/"
-                class="btn btn-warning btn-sm">
+                <a href="/clientes/editar/{{ cliente.codigo }}"
+                    class="acoes"
+                    title="Editar">
+                    <i class="bi bi-pencil-square"></i>
+                 </a>
 
-                ✏️ Editar
-
+                <a href="/clientes/excluir/{{ cliente.codigo }}"
+                    class="acoes"
+                    title="Excluir">
+                    <i class="bi bi-trash"></i>
                 </a>
 
-                <a href="/clientes/excluir/{{ cliente.cpf }}/"
-                class="btn btn-danger btn-sm">
-
-                🗑️ Excluir
-
-            </a>
-
-        </td>
-
-</tr>
+            </td>
+        </tr>
 
         </tr>
         

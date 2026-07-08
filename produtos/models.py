@@ -20,11 +20,7 @@ class Produto(models.Model):
         max_length=20,
         help_text='Cor do produto'
     )
-    
-    imagem = models.ImageField(
-        upload_to='produtos/',
-    )
-    
+        
     fabricante = models.ForeignKey(
         Fabricante,
         on_delete=models.CASCADE,
@@ -32,4 +28,4 @@ class Produto(models.Model):
     )
     
     def __str__(self):
-        return f"{self.nome} {self.preco_compra} {self.preco_venda} {self.cor} {self.imagem} {self.fabricante}"
+        return f"{self.nome} {self.preco_compra} {self.preco_venda} {self.cor} {self.fabricante}"

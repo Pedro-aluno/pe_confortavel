@@ -13,4 +13,16 @@ urlpatterns = [
         views.listar_fabricantes,
         name='listar_fabricantes'
     ),
+    
+    path(
+        'editar/<int:codigo>/',
+        views.editar_fabricante,
+        name='editar_fabricante'
+    ),
+
+    path(
+        'excluir/<int:codigo>/',
+        views.excluir_fabricante,
+        name='excluir_fabricante'
+    ),
 ]

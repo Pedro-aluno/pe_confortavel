@@ -19,7 +19,7 @@ body{
 
 .nav-link{
 
-    color:white !important;
+    color:white;
 
     margin-left:15px;
 
@@ -33,7 +33,7 @@ body{
 
     background:#2b4b74;
 
-    color:#ffc107 !important;
+    color:#ffc107;
 
 }
 
@@ -157,3 +157,29 @@ img{
 
 }
 
+.acoes{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 40px;
+    height: 40px;
+
+    margin: 0 10px;
+
+    color: #495057;
+
+    font-size: 1.2rem;
+
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    transition: all .2s ease;
+}
+
+.acoes:hover{
+    background-color: #f3f4f6;
+    color: #0d6efd;
+    transform: scale(1.1);
+}

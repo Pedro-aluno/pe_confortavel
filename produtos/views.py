@@ -18,7 +18,6 @@ def cadastro_produto(request):
             preco_compra=request.POST.get('preco_compra'),
             preco_venda=request.POST.get('preco_venda'),
             cor=request.POST.get('cor'),
-            imagem=request.FILES.get('imagem'),
             fabricante=fabricante
         )
 

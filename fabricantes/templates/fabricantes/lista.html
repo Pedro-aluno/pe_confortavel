@@ -14,8 +14,9 @@ Lista de Fabricantes
 
     <thead>
         <tr>
-            <th>Nome</th>
             <th>Código</th>
+            <th>Nome</th>
+            <th>Ações</th>
         </tr>
     </thead>
 
@@ -24,9 +25,31 @@ Lista de Fabricantes
         {% for fabricante in fabricantes %}
 
         <tr>
-            <td>{{ fabricante.nome }}</td>
             <td>{{ fabricante.codigo }}</td>
+            <td>{{ fabricante.nome }}</td>
+
+           <td class="text-center">
+
+                <a href="/fabricantes/editar/{{ fabricante.codigo }}/"
+                    class="acoes">
+
+                    <i class="bi bi-pencil-square"></i>
+
+                </a>
+
+                <a href="/fabricantes/excluir/{{ fabricante.codigo }}/"
+                    class="acoes">
+                     
+
+                    <i class="bi bi-trash"></i>
+
+                 </a>
+
+</td>
+
         </tr>
+
+        
 
         {% endfor %}
 

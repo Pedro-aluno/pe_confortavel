@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Editar Fabricante
+{% endblock %}
+
+{% block titulo_pagina %}
+Editar Fabricante
+{% endblock %}
+
+{% block corpo %}
+
+<form method="POST">
+
+    {% csrf_token %}
+
+    <div class="mb-3">
+
+        <label>Nome</label>
+
+        <input
+            type="text"
+            class="form-control"
+            name="nome"
+            value="{{ fabricante.nome }}"
+            required>
+
+    </div>
+
+    <button
+        type="submit"
+        class="btn btn-success">
+
+        Salvar Alterações
+
+    </button>
+
+</form>
+
+{% endblock %}
