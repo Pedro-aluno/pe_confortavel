@@ -40,7 +40,7 @@ class Cliente(models.Model):
     )
     
     contato = models.CharField(
-        max_length=100,
+        max_length=1,
         help_text='Contato do cliente'
     )
     

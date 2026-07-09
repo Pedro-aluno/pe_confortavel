@@ -15,14 +15,14 @@ urlpatterns = [
     ),
     
     path(
-    'editar/<str:cpf>/',
-    views.editar_cliente,
-    name='editar_cliente'
+        'editar/<str:cpf>/',
+        views.editar_cliente,
+        name='editar_cliente'
     ),
 
     path(
-    'excluir/<str:cpf>/',
-    views.excluir_cliente,
-    name='excluir_cliente'
+        'excluir/<str:cpf>/',
+        views.excluir_cliente,
+        name='excluir_cliente'
     ),
 ]

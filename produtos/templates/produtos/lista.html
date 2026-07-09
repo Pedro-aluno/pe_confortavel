@@ -22,6 +22,7 @@ Lista de Produtos
             <th>Venda</th>
             <th>Cor</th>
             <th>Fabricante</th>
+            <th>Ações</th>
 
         </tr>
 
@@ -42,6 +43,27 @@ Lista de Produtos
             <td>{{ produto.cor }}</td>
 
             <td>{{ produto.fabricante.nome }}</td>
+
+            <td class="text-center">
+
+                <a href="/produtos/editar/{{ produto.id}}/"
+                    class="acoes"
+                    title="Editar">
+
+                    <i class="bi bi-pencil-square"></i>
+
+                </a>
+
+                <a href="/produtos/excluir/{{ produto.id}}/"
+                    class="acoes"
+                    title="Excluir">
+                    
+
+                    <i class="bi bi-trash"></i>
+
+                </a>
+
+</td>
 
         </tr>
 

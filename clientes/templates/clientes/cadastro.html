@@ -16,29 +16,32 @@ Cadastro de Cliente
 
     <div class="mb-3">
         <label>Nome</label>
-        <input type="text"
-               class="form-control"
-               id="idTxtNome"
-               name="nome"
-               required>
+       <input
+              type="text"
+              class="form-control"
+              name="nome"
+              value="{{ cliente.nome }}"
+              required>
     </div>
 
     <div class="mb-3">
         <label>CPF</label>
-        <input type="text"
-               class="form-control"
-               id="idTxtCpf"
-               name="cpf"
-               maxlength="11"
-               required>
-    </div>
+       <input
+              type="text"
+              class="form-control"
+              name="cpf"
+              value="{{ cliente.cpf }}"
+              required>
+              </div>
 
     <div class="mb-3">
         <label>Endereço</label>
         <input type="text"
                class="form-control"
                id="idTxtEndereco"
-               name="endereco">
+               name="endereco"
+               value="{{ cliente.endereco }}"
+               required>
     </div>
 
     <div class="mb-3">
@@ -47,7 +50,9 @@ Cadastro de Cliente
                class="form-control"
                id="idTxtTelefone"
                maxlength="9"
-               name="telefone">
+               name="telefone"
+               value="{{ cliente.telefone }}"
+               required>
     </div>
 
     <div class="mb-3">
@@ -56,6 +61,7 @@ Cadastro de Cliente
            class="form-control"
            name="uf"
            maxlength="2"
+           value="{{ cliente.uf }}"
            required>
     </div>
 
@@ -63,38 +69,67 @@ Cadastro de Cliente
     <label>Cidade</label>
     <input type="text"
            class="form-control"
-           name="cidade">
+           name="cidade"
+           value="{{ cliente.cidade }}"
+           required>
     </div>
 
     <div class="mb-3">
     <label>Gênero</label>
-    <select class="form-select" name="genero" required>
-        <option value="">Selecione</option>
-        <option value="M">Masculino</option>
-        <option value="F">Feminino</option>
-        <option value="O">Outro</option>
-    </select>
+       <select name="genero" class="form-select">
+
+       <option value="">Selecione</option>
+
+       <option value="Masculino"
+              {% if cliente.genero == 'Masculino' %}selected{% endif %}>
+              Masculino
+       </option>
+
+    <option value="Feminino"
+        {% if cliente.genero == 'Feminino' %}selected{% endif %}>
+        Feminino
+    </option>
+
+    <option value="Outro"
+        {% if cliente.genero == 'Outro' %}selected{% endif %}>
+        Outro
+    </option>
+
+       </select>
     </div>
 
-    <div class="mb-3">
-    <label>Contato</label>
-    <input type="text"
-           class="form-control"
-           name="contato">
-    </div>
+<div class="mb-3">
+    <label class="form-label">Contato</label>
+
+    <select name="contato" class="form-select" required>
+
+        <option value="">Selecione</option>
+
+        <option value="C">Carta</option>
+        <option value="E">E-mail</option>
+        <option value="T">Telefone</option>
+        <option value="F">Fax</option>
+
+    </select>
+
+</div>
 
     <div class="mb-3">
     <label>Email</label>
     <input type="email"
            class="form-control"
-           name="email">
+           name="email"
+           value="{{ cliente.email }}"
+           required>
     </div>
 
     <div class="mb-3">
     <label>Senha</label>
     <input type="password"
            class="form-control"
-           name="senha">
+           name="senha"
+           value="{{ cliente.senha }}"
+           required>
     </div>
 
     <button

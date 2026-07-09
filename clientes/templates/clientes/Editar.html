@@ -1,0 +1,167 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Editar Cliente
+{% endblock %}
+
+{% block titulo_pagina %}
+Editar Cliente
+{% endblock %}
+
+{% block corpo %}
+
+<form method="POST" id="idFrmCliente">
+
+    {% csrf_token %}
+
+    <div class="mb-3">
+        <label>Nome</label>
+       <input
+            type="text"
+            class="form-control"
+            name="nome"
+            value="{{ cliente.nome }}"
+            required>
+    </div>
+
+    <div class="mb-3">
+        <label>CPF</label>
+       <input
+              type="text"
+              class="form-control"
+              name="cpf"
+              value="{{ cliente.cpf }}"
+              required>
+    </div>
+    
+
+    <div class="mb-3">
+        <label>Endereço</label>
+        <input
+                 type="text"
+               class="form-control"
+               id="idTxtEndereco"
+               name="endereco"
+               value="{{ cliente.endereco }}"
+               required>
+    </div>            
+          
+
+    <div class="mb-3">
+        <label>Telefone</label>
+        <input
+            type="text"
+            class="form-control"
+            id="idTxtTelefone"
+            maxlength="9"
+            name="telefone"
+            value="{{ cliente.telefone }}"
+            required>
+    </div>
+
+    <div class="mb-3">
+        <label>UF</label>
+        <input type="text"
+                class="form-control"
+                name="uf"
+                maxlength="2"
+                value="{{ cliente.uf }}"
+                required>
+    </div>
+
+    <div class="mb-3">
+    <label>Cidade</label>
+    <input type="text"
+           class="form-control"
+           name="cidade"
+           value="{{ cliente.cidade }}"
+           required>
+    </div>
+
+    <div class="mb-3">
+    <label>Gênero</label>
+       <select name="genero" class="form-select">
+
+    <option value="Masculino"
+        {% if cliente.genero == 'Masculino' %}selected{% endif %}>
+        Masculino
+    </option>
+
+    <option value="Feminino"
+        {% if cliente.genero == 'Feminino' %}selected{% endif %}>
+        Feminino
+    </option>
+
+    <option value="Outro"
+        {% if cliente.genero == 'Outro' %}selected{% endif %}>
+        Outro
+    </option>
+
+       </select>
+
+    </div>
+    
+
+    <div class="mb-3">
+    <label class="form-label">Contato</label>
+
+    <select name="contato" class="form-select" required>
+
+        <option value="">Selecione</option>
+
+        <option value="C"
+            {% if cliente.contato == "C" %}selected{% endif %}>
+            Carta
+        </option>
+
+        <option value="E"
+            {% if cliente.contato == "E" %}selected{% endif %}>
+            E-mail
+        </option>
+
+        <option value="T"
+            {% if cliente.contato == "T" %}selected{% endif %}>
+            Telefone
+        </option>
+
+        <option value="F"
+            {% if cliente.contato == "F" %}selected{% endif %}>
+            Fax
+        </option>
+
+    </select>
+
+</div>
+
+    <div class="mb-3">
+    <label>Email</label>
+    <input type="email"
+           class="form-control"
+           name="email"
+           value="{{ cliente.email }}"
+           required>
+    </div>
+
+    <div class="mb-3">
+    <label>Senha</label>
+    <input type="password"
+           class="form-control"
+           name="senha"
+           value="{{ cliente.senha }}"
+           required>
+    </div>
+
+    <button>
+    <a href="/clientes/editar/{{ cliente.cpf }}/"
+        class="acoes"
+        title="Editar">
+
+    <i class="bi bi-pencil-square"></i>
+
+    </button>
+
+    </a>
+
+</form>
+
+{% endblock %}

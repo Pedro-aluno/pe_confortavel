@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     'clientes',
     'fabricantes',
     'produtos',
+    'contato',
 ]
 
 MIDDLEWARE = [

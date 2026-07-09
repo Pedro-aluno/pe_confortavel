@@ -1,0 +1,123 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Contato
+{% endblock %}
+
+{% block titulo_pagina %}
+Contato
+{% endblock %}
+
+{% block corpo %}
+
+<div class="container mt-4">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-primary text-white">
+            <h4 class="mb-0">
+                <i class="bi bi-envelope-fill"></i>
+                Fale Conosco
+            </h4>
+        </div>
+
+        <div class="card-body">
+
+            <form method="POST">
+
+                {% csrf_token %}
+
+                <div class="mb-3">
+                    <label class="form-label">Nome Completo</label>
+                    <input
+                        type="text"
+                        class="form-control"
+                        name="nome"
+                        maxlength="100"
+                        placeholder="Digite seu nome completo"
+                        required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">E-mail</label>
+                    <input
+                        type="email"
+                        maxlength="100"
+                        class="form-control"
+                        name="email"
+                        placeholder="Digite seu e-mail"
+                        required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Telefone</label>
+                    <input
+                        type="text"
+                        class="form-control"
+                        name="telefone"
+                        placeholder="(00) 00000-0000"
+                        maxlength="11"
+                        required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Melhor hora para contato</label>
+
+                    <select
+                        class="form-select"
+                        name="melhor_hora"
+                        required>
+
+                        <option value="">Selecione</option>
+                        <option value="Manhã">Manhã</option>
+                        <option value="Tarde">Tarde</option>
+                        <option value="Noite">Noite</option>
+
+                    </select>
+
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Mensagem</label>
+
+                    <textarea
+                        class="form-control"
+                        name="mensagem"
+                        rows="5"
+                        placeholder="Digite sua mensagem..."
+                        maxlength="1024"
+                        required></textarea>
+
+                </div>
+
+                <div class="d-flex justify-content-between">
+
+                    <button
+                        type="reset"
+                        class="btn btn-secondary">
+
+                        <i class="bi bi-x-circle"></i>
+                        Limpar
+
+                    </button>
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary">
+
+                        <i class="bi bi-send-fill"></i>
+                        Enviar
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
